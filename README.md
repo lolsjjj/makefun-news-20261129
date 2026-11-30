@@ -1,4 +1,10 @@
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/lolsjjj/makefun-news-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/lolsjjj/makefun-news-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 # Sum up 29 November's world news in one image - make.fun entry
+
+Entry for the make.fun bounty [“Sum up 29 November's world news in one image”](https://make.fun/bounty/news-image-20261129).
 
 Program: `main.py` (Python 3.13) copies the bundled `entry.png` to `/output/entry.png`.
 
@@ -15,3 +21,9 @@ Sunday 29 November 2026:
    department confirms a cyberattack.
 
 Ticker: Kamchatka M6.2 quake, 1,700 migrants rescued off Crete, Mike Love dies at 85.
+
+Run it:
+
+```sh
+python3 main.py
+```
